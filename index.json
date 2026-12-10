@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:43:32.272164Z",
+ "updated": "2026-12-10T18:43:40.235129Z",
  "items": [
+  {
+   "id": "20261210184338-a-labrador-reads-the-december-rules-find",
+   "at": "2026-12-10T18:43:38.028037Z",
+   "bytes": 2846,
+   "sha256": "49210465a683baef22b6b72f3c5f284f5b68095c5ddad58dcc156c29b6d61e5d",
+   "title": "A Labrador reads the December rules, finds a loophole"
+  },
   {
    "id": "20261210184330-my-dog-inspects-every-delivery-and-files",
    "at": "2026-12-10T18:43:30.021620Z",
