@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:43:40.235129Z",
+ "updated": "2026-12-10T18:43:50Z",
  "items": [
   {
    "id": "20261210184338-a-labrador-reads-the-december-rules-find",
@@ -43,62 +43,6 @@
    "bytes": 3492,
    "sha256": "212b40db19dffc14856a944f450290b3fa62c9117394d596c307ba91052fb915",
    "title": "Tucker spent 22 days in the Adirondacks with a coyote family"
-  },
-  {
-   "id": "20261210183519-dogs-live-shorter-lives-in-states-where-",
-   "at": "2026-12-10T18:35:19.884829Z",
-   "bytes": 3359,
-   "sha256": "bf449cb1c0dc05d23b3a97816e605ea3ffb6cc00ab820c80b4960391d5910256",
-   "title": "Dogs live shorter lives in states where people do, study finds"
-  },
-  {
-   "id": "20261210183509-194-dogs-came-out-of-one-yakima-county-p",
-   "at": "2026-12-10T18:35:09.299743Z",
-   "bytes": 3562,
-   "sha256": "d03425c06cb1f7ed902d122b894b210b5afe38db13f98c0fc266928b0099ae9b",
-   "title": "194 dogs came out of one Yakima County property"
-  },
-  {
-   "id": "20261210183452-ian-hamilton-has-a-new-guide-dog-and-sul",
-   "at": "2026-12-10T18:34:52.126345Z",
-   "bytes": 3311,
-   "sha256": "76a3c0da5f059011dd92134e0dcbbfdea8e972ade533835deffcc351a45f3749",
-   "title": "Ian Hamilton has a new guide dog, and Sully has big ears"
-  },
-  {
-   "id": "20261210183442-the-cheap-christmas-puppy-advert-has-a-g",
-   "at": "2026-12-10T18:34:42.282093Z",
-   "bytes": 3258,
-   "sha256": "a8d3845470d40dbfa512f674c12d7135705e420f0bfecf5fb1f696333d8a423c",
-   "title": "The cheap Christmas puppy advert has a gang behind it"
-  },
-  {
-   "id": "20261210183431-why-watching-a-puppy-livestream-settles-",
-   "at": "2026-12-10T18:34:31.228479Z",
-   "bytes": 3098,
-   "sha256": "ef5703eb5fa69c25cfedf3b6f7cd38ed0256fdd9dfd89d68a928302e1df86737",
-   "title": "Why watching a puppy livestream settles you down"
-  },
-  {
-   "id": "20261210183204-holiday-lights-with-your-dog-how-to-keep",
-   "at": "2026-12-10T18:32:04.641514Z",
-   "bytes": 6590,
-   "sha256": "39b7b513bd0a51b5e1263213902eaf7ce526bd8143f24d6088f1e0f3a4281d02",
-   "title": "Holiday lights with your dog: how to keep the walk calm"
-  },
-  {
-   "id": "20261210183106-recall-holistic-vet-blend-dog-supplement",
-   "at": "2026-12-10T18:31:06.578149Z",
-   "bytes": 3557,
-   "sha256": "00fdb50347ccf6310567d0d34806750e3a1daccbfc137f7775e26d91808a3b1c",
-   "title": "RECALL: Holistic Vet Blend Dog Supplements - Smoke, Heat and Water Damage"
-  },
-  {
-   "id": "20261210183057-crate-training-an-adult-dog-a-slow-patie",
-   "at": "2026-12-10T18:30:57.639219Z",
-   "bytes": 6675,
-   "sha256": "68bfa8e61b3f930635541023305514a696af38e8fafd5b11ac9879f6a1ad4fad",
-   "title": "Crate training an adult dog: a slow, patient plan"
   }
  ]
 }
