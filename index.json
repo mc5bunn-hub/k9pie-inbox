@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:30:39.684501Z",
+ "updated": "2026-12-10T18:30:49.665444Z",
  "items": [
+  {
+   "id": "20261210183047-dogs-who-treat-the-first-snow-as-a-perso",
+   "at": "2026-12-10T18:30:47.055441Z",
+   "bytes": 3805,
+   "sha256": "2039d7038325f99d06cb80941d71f4477bc93ed8c2aa99dea1e9d0501fdecfbe",
+   "title": "Dogs who treat the first snow as a personal invitation"
+  },
   {
    "id": "20261210183036-usda-says-an-iowa-puppy-mill-faked-its-v",
    "at": "2026-12-10T18:30:36.634637Z",
