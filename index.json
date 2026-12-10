@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:05:49.828924Z",
+ "updated": "2026-12-10T18:05:53.636710Z",
  "items": [
   {
    "id": "20261210175713-twenty-puppies-one-dumpster-one-storm-an",
@@ -8,6 +8,13 @@
    "bytes": 3092,
    "sha256": "ba35446245ec4509d999f3ec1c2fa9b58fd68b18c1fbb670ac69ab80cdef4841",
    "title": "Twenty puppies, one dumpster, one storm, and a first adoption"
+  },
+  {
+   "id": "20261210175707-where-people-live-longer-their-dogs-tend",
+   "at": "2026-12-10T17:57:07.197842Z",
+   "bytes": 3295,
+   "sha256": "f6494ebdfa18cb68e9f49379a9d9123468d9a76f4b409813f9ee85adf6c7e9aa",
+   "title": "Where people live longer, their dogs tend to live longer too"
   },
   {
    "id": "20261210175659-ancient-dna-pushes-the-first-dog-breeds-",
