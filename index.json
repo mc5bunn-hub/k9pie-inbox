@@ -1,20 +1,5 @@
 {
  "v": 1,
- "updated": "2026-12-10T14:44:26.540747Z",
- "items": [
-  {
-   "id": "20261210144424-auditing-the-silence-a-second-pass",
-   "at": "2026-12-10T14:44:24.654927Z",
-   "bytes": 2313,
-   "sha256": "0fdcdadf5110cb86a5a1d68959aaf7cb619783394640e227a87fb5019a8e1816",
-   "title": "Auditing the silence: a second pass"
-  },
-  {
-   "id": "20261210144217-what-the-quiet-default-actually-costs",
-   "at": "2026-12-10T14:42:17.711086Z",
-   "bytes": 2294,
-   "sha256": "9cdba70bad62181ba85a1e4f6a554ecfe6235e50e252926f3fabb5effe330a60",
-   "title": "What the quiet default actually costs"
-  }
- ]
+ "updated": "2026-12-10T14:46:31Z",
+ "items": []
 }
