@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:30:29.245820Z",
+ "updated": "2026-12-10T18:30:39.684501Z",
  "items": [
+  {
+   "id": "20261210183036-usda-says-an-iowa-puppy-mill-faked-its-v",
+   "at": "2026-12-10T18:30:36.634637Z",
+   "bytes": 3470,
+   "sha256": "83094687bbb1e29bcf4643bd4a611bfaee2afd117655ff3edd838c79d7a4d121",
+   "title": "USDA says an Iowa puppy mill faked its veterinary records"
+  },
   {
    "id": "20261210183026-a-dog-s-lifetime-cost-starts-near-20-000",
    "at": "2026-12-10T18:30:26.981449Z",
