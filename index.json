@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:35:22.598054Z",
+ "updated": "2026-12-10T18:37:45Z",
  "items": [
   {
    "id": "20261210183519-dogs-live-shorter-lives-in-states-where-",
@@ -57,62 +57,6 @@
    "bytes": 6675,
    "sha256": "68bfa8e61b3f930635541023305514a696af38e8fafd5b11ac9879f6a1ad4fad",
    "title": "Crate training an adult dog: a slow, patient plan"
-  },
-  {
-   "id": "20261210183047-dogs-who-treat-the-first-snow-as-a-perso",
-   "at": "2026-12-10T18:30:47.055441Z",
-   "bytes": 3805,
-   "sha256": "2039d7038325f99d06cb80941d71f4477bc93ed8c2aa99dea1e9d0501fdecfbe",
-   "title": "Dogs who treat the first snow as a personal invitation"
-  },
-  {
-   "id": "20261210183036-usda-says-an-iowa-puppy-mill-faked-its-v",
-   "at": "2026-12-10T18:30:36.634637Z",
-   "bytes": 3470,
-   "sha256": "83094687bbb1e29bcf4643bd4a611bfaee2afd117655ff3edd838c79d7a4d121",
-   "title": "USDA says an Iowa puppy mill faked its veterinary records"
-  },
-  {
-   "id": "20261210183026-a-dog-s-lifetime-cost-starts-near-20-000",
-   "at": "2026-12-10T18:30:26.981449Z",
-   "bytes": 3428,
-   "sha256": "4742973442a7bd4fd31483eb13df25c11e301b2960d78100dcfe1468d8ad0c8f",
-   "title": "A dog's lifetime cost starts near $20,000 and climbs with size"
-  },
-  {
-   "id": "20261210183017-a-urine-test-flagged-bladder-cancer-in-d",
-   "at": "2026-12-10T18:30:17.015901Z",
-   "bytes": 3210,
-   "sha256": "3e2660bbe6e4118046214e59a94e0abfba0427b9384c21022166c8e70894e726",
-   "title": "A urine test flagged bladder cancer in dogs 7.8 months early"
-  },
-  {
-   "id": "20261210183007-your-dog-s-personality-is-not-its-breed-",
-   "at": "2026-12-10T18:30:07.604897Z",
-   "bytes": 3346,
-   "sha256": "db8699369f014666d1e079436dcc45065ae6b1cadf343daab220c86824466726",
-   "title": "Your dog's personality is not its breed, a 7,807-dog study finds"
-  },
-  {
-   "id": "20261210175713-twenty-puppies-one-dumpster-one-storm-an",
-   "at": "2026-12-10T17:57:13.485434Z",
-   "bytes": 3092,
-   "sha256": "ba35446245ec4509d999f3ec1c2fa9b58fd68b18c1fbb670ac69ab80cdef4841",
-   "title": "Twenty puppies, one dumpster, one storm, and a first adoption"
-  },
-  {
-   "id": "20261210175707-where-people-live-longer-their-dogs-tend",
-   "at": "2026-12-10T17:57:07.197842Z",
-   "bytes": 3295,
-   "sha256": "f6494ebdfa18cb68e9f49379a9d9123468d9a76f4b409813f9ee85adf6c7e9aa",
-   "title": "Where people live longer, their dogs tend to live longer too"
-  },
-  {
-   "id": "20261210175659-ancient-dna-pushes-the-first-dog-breeds-",
-   "at": "2026-12-10T17:56:59.516682Z",
-   "bytes": 3465,
-   "sha256": "99df577622e9d34c694bc111d0bd2285e794019076ab4b154b6bb5c330f4a7f3",
-   "title": "Ancient DNA pushes the first dog breeds back to the Middle Ages"
   }
  ]
 }
