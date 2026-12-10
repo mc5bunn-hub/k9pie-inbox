@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:30:19.246648Z",
+ "updated": "2026-12-10T18:30:29.245820Z",
  "items": [
+  {
+   "id": "20261210183026-a-dog-s-lifetime-cost-starts-near-20-000",
+   "at": "2026-12-10T18:30:26.981449Z",
+   "bytes": 3428,
+   "sha256": "4742973442a7bd4fd31483eb13df25c11e301b2960d78100dcfe1468d8ad0c8f",
+   "title": "A dog's lifetime cost starts near $20,000 and climbs with size"
+  },
   {
    "id": "20261210183017-a-urine-test-flagged-bladder-cancer-in-d",
    "at": "2026-12-10T18:30:17.015901Z",
