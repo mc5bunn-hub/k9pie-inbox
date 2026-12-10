@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:51:00.767102Z",
+ "updated": "2026-12-10T18:51:18.264108Z",
  "items": [
+  {
+   "id": "20261210185115-a-school-dog-died-in-a-parked-car-the-bo",
+   "at": "2026-12-10T18:51:15.964934Z",
+   "bytes": 6355,
+   "sha256": "2adc9881f8ea3d333b81ce3e4a1c2a86f35b3ca2f5c95f672fb6fc5b20e3da22",
+   "title": "A school dog died in a parked car. The board dismissed her handler"
+  },
   {
    "id": "20261210185058-a-two-shot-heartworm-treatment-worked-in",
    "at": "2026-12-10T18:50:58.489835Z",
