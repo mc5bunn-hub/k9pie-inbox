@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-10T18:43:04.357711Z",
+ "updated": "2026-12-10T18:43:12.914561Z",
  "items": [
+  {
+   "id": "20261210184310-facility-safety-watch-salmonella-found-a",
+   "at": "2026-12-10T18:43:10.599329Z",
+   "bytes": 5649,
+   "sha256": "afb640ea143a2e5edc64183fe889ea95473c2c3dbfe4a7e37603a49872e5aa87",
+   "title": "FACILITY SAFETY WATCH: Salmonella Found Again at the Sioux City Plant That Makes Country Vet Dog Biscuits"
+  },
   {
    "id": "20261210184302-a-puppy-died-of-rabies-franklin-county-h",
    "at": "2026-12-10T18:43:02.129580Z",
