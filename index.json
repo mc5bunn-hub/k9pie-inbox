@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-11T11:33:59.485649Z",
+ "updated": "2026-12-11T13:04:42.095342Z",
  "items": [
+  {
+   "id": "20261211130439-four-beagles-take-on-a-cartoon-villain-s",
+   "at": "2026-12-11T13:04:39.949436Z",
+   "bytes": 2729,
+   "sha256": "85d060c8852b18c4560b8bdb95bf8713b1121fdf963ed5d6b76c3408e329116f",
+   "title": "Four beagles take on a cartoon villain, shovel first"
+  },
   {
    "id": "20261211113357-a-missing-dog-was-pulled-from-the-atlant",
    "at": "2026-12-11T11:33:57.543448Z",
