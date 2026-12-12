@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-12T11:36:04.897660Z",
+ "updated": "2026-12-12T11:36:16.036482Z",
  "items": [
+  {
+   "id": "20261212113613-your-dog-is-not-a-tax-deduction-with-a-f",
+   "at": "2026-12-12T11:36:13.933682Z",
+   "bytes": 3450,
+   "sha256": "27df82d8b6bda144bf48bc5727491498d0d7c06a247ddcf382e7e4f6240f91b4",
+   "title": "Your dog is not a tax deduction, with a few exceptions"
+  },
   {
    "id": "20261212113602-hunter-charged-after-shooting-a-dog-he-m",
    "at": "2026-12-12T11:36:02.414244Z",
