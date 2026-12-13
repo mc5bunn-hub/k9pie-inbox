@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-12T11:51:48.080518Z",
+ "updated": "2026-12-13T11:33:07.922881Z",
  "items": [
+  {
+   "id": "20261213113305-prison-dog-program-has-trained-23-000-do",
+   "at": "2026-12-13T11:33:05.719242Z",
+   "bytes": 3333,
+   "sha256": "ba86df0966cb6dda808385bc8949ca9bb5eee2fbeb9dfd23ef84fa840b70a5a3",
+   "title": "Prison dog program has trained 23,000 dogs since 2002"
+  },
   {
    "id": "20261212115145-facility-safety-watch-new-jersey-asks-a-",
    "at": "2026-12-12T11:51:45.962569Z",
