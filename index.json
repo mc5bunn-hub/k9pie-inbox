@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-15T11:33:31.801032Z",
+ "updated": "2026-12-15T11:33:47.251688Z",
  "items": [
+  {
+   "id": "20261215113344-she-paid-thousands-for-a-puppy-that-neve",
+   "at": "2026-12-15T11:33:44.879155Z",
+   "bytes": 3248,
+   "sha256": "1a84faff49fbd88919b59d38054c850fa20ded81738642ff2cd4303c774c0b43",
+   "title": "She paid thousands for a puppy that never arrived"
+  },
   {
    "id": "20261215113329-why-christmas-is-stressful-for-your-dog-",
    "at": "2026-12-15T11:33:29.722284Z",
