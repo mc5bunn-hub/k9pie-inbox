@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-17T11:33:23.162122Z",
+ "updated": "2026-12-17T11:48:41.320433Z",
  "items": [
+  {
+   "id": "20261217114839-facility-safety-watch-fda-warning-letter",
+   "at": "2026-12-17T11:48:39.282969Z",
+   "bytes": 5365,
+   "sha256": "6189bce16e80fb82d21f82ba5955bf48e3411a9f76e0d979a5b2db19d4948e8e",
+   "title": "FACILITY SAFETY WATCH: FDA Warning Letter at the Plant That Makes Dogswell Pet Wormer"
+  },
   {
    "id": "20261217113321-when-a-puzzle-fails-dogs-check-in-with-t",
    "at": "2026-12-17T11:33:21.052710Z",
