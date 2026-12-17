@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-16T13:05:41.716748Z",
+ "updated": "2026-12-17T11:32:40.900860Z",
  "items": [
+  {
+   "id": "20261217113238-antifreeze-sprayed-on-a-fence-killed-an-",
+   "at": "2026-12-17T11:32:38.334133Z",
+   "bytes": 3208,
+   "sha256": "aebb8be334ad8b5773a93b27f11dfc4f9a83a0e6e86351de369598acede624a3",
+   "title": "Antifreeze sprayed on a fence killed an Omaha family's dog"
+  },
   {
    "id": "20261216130539-the-ice-maker-drops-a-cube-and-my-dog-co",
    "at": "2026-12-16T13:05:39.136373Z",
