@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-17T11:32:50.985610Z",
+ "updated": "2026-12-17T11:33:23.162122Z",
  "items": [
+  {
+   "id": "20261217113321-when-a-puzzle-fails-dogs-check-in-with-t",
+   "at": "2026-12-17T11:33:21.052710Z",
+   "bytes": 3320,
+   "sha256": "6e2581eb5f9aee4d39e62ec918d1de799c362c07828e042f2972c800e6133300",
+   "title": "When a puzzle fails, dogs check in with their humans first"
+  },
   {
    "id": "20261217113248-fbi-rescues-26-dogs-from-a-suspected-dog",
    "at": "2026-12-17T11:32:48.864849Z",
