@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-17T11:32:40.900860Z",
+ "updated": "2026-12-17T11:32:50.985610Z",
  "items": [
+  {
+   "id": "20261217113248-fbi-rescues-26-dogs-from-a-suspected-dog",
+   "at": "2026-12-17T11:32:48.864849Z",
+   "bytes": 3308,
+   "sha256": "238108b76cd507016169a1b2c39c39554ddb91d16a5e8120991fbe056400567c",
+   "title": "FBI rescues 26 dogs from a suspected dogfighting ring in Georgia"
+  },
   {
    "id": "20261217113238-antifreeze-sprayed-on-a-fence-killed-an-",
    "at": "2026-12-17T11:32:38.334133Z",
