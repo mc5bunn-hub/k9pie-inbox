@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-18T11:34:38.943825Z",
+ "updated": "2026-12-18T11:34:49.797665Z",
  "items": [
+  {
+   "id": "20261218113447-congress-passes-the-bark-act-to-make-she",
+   "at": "2026-12-18T11:34:47.861960Z",
+   "bytes": 3315,
+   "sha256": "512c5f46588d4fd8e96c95fd9556324ca7ea14662b04d59036f695a52917abb6",
+   "title": "Congress passes the BARK Act to make shelter donations easier"
+  },
   {
    "id": "20261218113436-pet-meds-mailed-from-canada-face-new-cus",
    "at": "2026-12-18T11:34:36.894026Z",
