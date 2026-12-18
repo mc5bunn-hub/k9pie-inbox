@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-18T11:34:49.797665Z",
+ "updated": "2026-12-18T13:04:39.182741Z",
  "items": [
+  {
+   "id": "20261218130437-daisy-has-decided-bath-time-is-a-group-a",
+   "at": "2026-12-18T13:04:37.064628Z",
+   "bytes": 2784,
+   "sha256": "de148fd52699b3bad79f4817c85a03f6877a30555a6b2e61fe0a7daff1a0b252",
+   "title": "Daisy has decided bath time is a group activity"
+  },
   {
    "id": "20261218113447-congress-passes-the-bark-act-to-make-she",
    "at": "2026-12-18T11:34:47.861960Z",
@@ -15,6 +22,13 @@
    "bytes": 3503,
    "sha256": "efc609f1c462af03910b6253a14ca9c772400e210310714e3da15b80fa49c229",
    "title": "Pet meds mailed from Canada face new customs rules in January"
+  },
+  {
+   "id": "20261218113419-dogs-and-cats-grieve-when-someone-leaves",
+   "at": "2026-12-18T11:34:19.292563Z",
+   "bytes": 3288,
+   "sha256": "76e8801e66167c22da1ce02feb4448e45939f0aad0175bde25da1b66bf993494",
+   "title": "Dogs and cats grieve when someone leaves the home, study finds"
   },
   {
    "id": "20261218113407-dogs-and-cats-grieve-when-someone-leaves",
