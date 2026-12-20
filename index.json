@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-20T11:35:29.027930Z",
+ "updated": "2026-12-20T15:04:18.172796Z",
  "items": [
+  {
+   "id": "20261220150416-the-first-pd-1-drug-for-dog-melanoma-and",
+   "at": "2026-12-20T15:04:16.124688Z",
+   "bytes": 7563,
+   "sha256": "792933c9acead18124a6e91940393d9390ee00ff0713ca58b5e60b30594ea0f7",
+   "title": "The first PD-1 drug for dog melanoma and mast cell tumors"
+  },
   {
    "id": "20261220113527-dogs-and-people-share-some-of-the-genes-",
    "at": "2026-12-20T11:35:27.015277Z",
@@ -274,13 +281,6 @@
    "bytes": 2759,
    "sha256": "d56de8c62a9e90700967ef4f92d9071619fab0d5025689b4b20363112f36b523",
    "title": "A missing dog was pulled from the Atlantic, then went home"
-  },
-  {
-   "id": "20261211113346-25-puppies-survived-parvo-and-the-shelte",
-   "at": "2026-12-11T11:33:46.435787Z",
-   "bytes": 3042,
-   "sha256": "740b245c6ba9c6b2ede0bfe4eaaab63c357714da0d12617c90eee1690c72ce1b",
-   "title": "25 puppies survived parvo, and the shelter credits its foster network"
   }
  ]
 }
