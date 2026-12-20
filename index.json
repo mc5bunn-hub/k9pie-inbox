@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-20T11:34:55.493405Z",
+ "updated": "2026-12-20T11:35:06.003589Z",
  "items": [
+  {
+   "id": "20261220113504-the-a-dog-is-for-life-slogan-turns-50-th",
+   "at": "2026-12-20T11:35:04.144580Z",
+   "bytes": 3413,
+   "sha256": "480decb65250b3fdbc467a78f93e3feb3a305a365cebccf00db3462e9934e3be",
+   "title": "The 'a dog is for life' slogan turns 50 this Christmas"
+  },
   {
    "id": "20261220113453-the-a-dog-is-for-life-slogan-turns-50-th",
    "at": "2026-12-20T11:34:53.608081Z",
@@ -274,13 +281,6 @@
    "bytes": 6355,
    "sha256": "2adc9881f8ea3d333b81ce3e4a1c2a86f35b3ca2f5c95f672fb6fc5b20e3da22",
    "title": "A school dog died in a parked car. The board dismissed her handler"
-  },
-  {
-   "id": "20261210185058-a-two-shot-heartworm-treatment-worked-in",
-   "at": "2026-12-10T18:50:58.489835Z",
-   "bytes": 7284,
-   "sha256": "fcf5cfa734a4a14dc8df1cfb06570040f95c733ad5c4835a3965ed450c8f962c",
-   "title": "A two-shot heartworm treatment worked in 168 shelter dogs"
   }
  ]
 }
