@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-20T11:35:06.003589Z",
+ "updated": "2026-12-20T11:35:17.004137Z",
  "items": [
+  {
+   "id": "20261220113515-dog-mountain-150-unfenced-acres-and-a-do",
+   "at": "2026-12-20T11:35:15.021619Z",
+   "bytes": 3086,
+   "sha256": "08f605e4e220919908f0abd39d082380b4a153d4eee6b4300d1bdc26c94d012f",
+   "title": "Dog Mountain: 150 unfenced acres and a dog chapel in Vermont"
+  },
   {
    "id": "20261220113504-the-a-dog-is-for-life-slogan-turns-50-th",
    "at": "2026-12-20T11:35:04.144580Z",
@@ -274,13 +281,6 @@
    "bytes": 3004,
    "sha256": "0cb5a2aa876504fac15b06900bd2fc03fb0b0dbb0e64f3acdecf9bbd9fe33802",
    "title": "A Tulsa therapy dog retired after 11 years of hospital visits"
-  },
-  {
-   "id": "20261210185115-a-school-dog-died-in-a-parked-car-the-bo",
-   "at": "2026-12-10T18:51:15.964934Z",
-   "bytes": 6355,
-   "sha256": "2adc9881f8ea3d333b81ce3e4a1c2a86f35b3ca2f5c95f672fb6fc5b20e3da22",
-   "title": "A school dog died in a parked car. The board dismissed her handler"
   }
  ]
 }
