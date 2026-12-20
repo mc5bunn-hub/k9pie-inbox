@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-20T11:35:17.004137Z",
+ "updated": "2026-12-20T11:35:29.027930Z",
  "items": [
+  {
+   "id": "20261220113527-dogs-and-people-share-some-of-the-genes-",
+   "at": "2026-12-20T11:35:27.015277Z",
+   "bytes": 3391,
+   "sha256": "d0d69e9f107d3fae8c2e6f6814a5f6b3b648e3e9570e1782ef11051619d094bc",
+   "title": "Dogs and people share some of the genes behind personality"
+  },
   {
    "id": "20261220113515-dog-mountain-150-unfenced-acres-and-a-do",
    "at": "2026-12-20T11:35:15.021619Z",
@@ -274,13 +281,6 @@
    "bytes": 3042,
    "sha256": "740b245c6ba9c6b2ede0bfe4eaaab63c357714da0d12617c90eee1690c72ce1b",
    "title": "25 puppies survived parvo, and the shelter credits its foster network"
-  },
-  {
-   "id": "20261211113327-a-tulsa-therapy-dog-retired-after-11-yea",
-   "at": "2026-12-11T11:33:27.932515Z",
-   "bytes": 3004,
-   "sha256": "0cb5a2aa876504fac15b06900bd2fc03fb0b0dbb0e64f3acdecf9bbd9fe33802",
-   "title": "A Tulsa therapy dog retired after 11 years of hospital visits"
   }
  ]
 }
