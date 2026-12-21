@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-21T11:36:46.968576Z",
+ "updated": "2026-12-21T13:09:06.280626Z",
  "items": [
+  {
+   "id": "20261221130904-dogs-in-christmas-outfits-with-notes-for",
+   "at": "2026-12-21T13:09:04.151725Z",
+   "bytes": 5322,
+   "sha256": "ba8aeaa41b0ce549cd9598ffbf50e62375a18a1439627478a7cbae6ce68f0ecf",
+   "title": "Dogs in Christmas outfits with notes for the photographer"
+  },
   {
    "id": "20261221113644-1-in-13-cardholders-carries-a-regular-pe",
    "at": "2026-12-21T11:36:44.614212Z",
@@ -274,13 +281,6 @@
    "bytes": 3450,
    "sha256": "27df82d8b6bda144bf48bc5727491498d0d7c06a247ddcf382e7e4f6240f91b4",
    "title": "Your dog is not a tax deduction, with a few exceptions"
-  },
-  {
-   "id": "20261212113602-hunter-charged-after-shooting-a-dog-he-m",
-   "at": "2026-12-12T11:36:02.414244Z",
-   "bytes": 3215,
-   "sha256": "28b7a12c1853111d056958fadf7da4d5438ef797d7dad682b2a767b0afd9a80b",
-   "title": "Hunter charged after shooting a dog he mistook for a deer"
   }
  ]
 }
