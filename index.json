@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-21T11:36:23.155268Z",
+ "updated": "2026-12-21T11:36:36.462305Z",
  "items": [
+  {
+   "id": "20261221113634-the-holiday-foods-that-can-send-your-dog",
+   "at": "2026-12-21T11:36:34.413657Z",
+   "bytes": 3184,
+   "sha256": "0dcf9cbd3742979f06a8e23f770a30ec84458ae6a4c6b90dfc0d09cb70cf8037",
+   "title": "The holiday foods that can send your dog to the vet"
+  },
   {
    "id": "20261221113620-autopsy-confirms-a-navajo-nation-doctor-",
    "at": "2026-12-21T11:36:20.974902Z",
@@ -274,13 +281,6 @@
    "bytes": 3279,
    "sha256": "b3996704e3d0d46eb2c495130c6c1b0181ba6f37189059c8b18610c035c25559",
    "title": "Barking at the mail carrier may signal a longer life, study finds"
-  },
-  {
-   "id": "20261211130439-four-beagles-take-on-a-cartoon-villain-s",
-   "at": "2026-12-11T13:04:39.949436Z",
-   "bytes": 2729,
-   "sha256": "85d060c8852b18c4560b8bdb95bf8713b1121fdf963ed5d6b76c3408e329116f",
-   "title": "Four beagles take on a cartoon villain, shovel first"
   }
  ]
 }
