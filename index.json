@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-20T15:04:18.172796Z",
+ "updated": "2026-12-21T11:36:23.155268Z",
  "items": [
+  {
+   "id": "20261221113620-autopsy-confirms-a-navajo-nation-doctor-",
+   "at": "2026-12-21T11:36:20.974902Z",
+   "bytes": 3322,
+   "sha256": "3b1bbb9af22b6c5f48062ad7347e2dd2beae133171b79bb66d125aa4e8d445c7",
+   "title": "Autopsy confirms a Navajo Nation doctor was killed by dogs"
+  },
   {
    "id": "20261220150416-the-first-pd-1-drug-for-dog-melanoma-and",
    "at": "2026-12-20T15:04:16.124688Z",
@@ -274,13 +281,6 @@
    "bytes": 2729,
    "sha256": "85d060c8852b18c4560b8bdb95bf8713b1121fdf963ed5d6b76c3408e329116f",
    "title": "Four beagles take on a cartoon villain, shovel first"
-  },
-  {
-   "id": "20261211113357-a-missing-dog-was-pulled-from-the-atlant",
-   "at": "2026-12-11T11:33:57.543448Z",
-   "bytes": 2759,
-   "sha256": "d56de8c62a9e90700967ef4f92d9071619fab0d5025689b4b20363112f36b523",
-   "title": "A missing dog was pulled from the Atlantic, then went home"
   }
  ]
 }
