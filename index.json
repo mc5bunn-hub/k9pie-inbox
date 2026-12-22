@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-22T11:36:06.854735Z",
+ "updated": "2026-12-22T14:05:19.105316Z",
  "items": [
+  {
+   "id": "20261222140514-cooperative-care-how-to-make-vet-visits-",
+   "at": "2026-12-22T14:05:14.337499Z",
+   "bytes": 7410,
+   "sha256": "c5c0079f64b19c9c3db5cf3da314bab733544de64627d0685fd3173c838a4958",
+   "title": "Cooperative care: how to make vet visits calm for your dog"
+  },
   {
    "id": "20261222113604-the-3-second-petting-test-that-tells-you",
    "at": "2026-12-22T11:36:04.556535Z",
@@ -274,13 +281,6 @@
    "bytes": 3301,
    "sha256": "8fa1eb2db458ef6db150b35780010379b26eb13e22eb0b7e04a13b7ba219ab62",
    "title": "Animal control shot hundreds of dogs, New Mexico investigation finds"
-  },
-  {
-   "id": "20261213113316-can-dogs-get-headaches-a-vet-explains-wh",
-   "at": "2026-12-13T11:33:16.761456Z",
-   "bytes": 3468,
-   "sha256": "357a07bbb1219245733953184fad227f36bd983603ccd31d449f14b512c365b3",
-   "title": "Can dogs get headaches? A vet explains what to watch for"
   }
  ]
 }
