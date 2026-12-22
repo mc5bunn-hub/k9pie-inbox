@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-21T13:09:06.280626Z",
+ "updated": "2026-12-22T11:35:42.048054Z",
  "items": [
+  {
+   "id": "20261222113539-a-mystery-dry-eye-is-costing-west-midlan",
+   "at": "2026-12-22T11:35:39.721747Z",
+   "bytes": 3345,
+   "sha256": "bbdc737aaf035d8d688edd197c713205e9b38f5ed8c41ad4bd44fdd428cc23b4",
+   "title": "A mystery dry eye is costing West Midlands dogs their eyes"
+  },
   {
    "id": "20261221130904-dogs-in-christmas-outfits-with-notes-for",
    "at": "2026-12-21T13:09:04.151725Z",
@@ -274,13 +281,6 @@
    "bytes": 5929,
    "sha256": "5c6fe8bd48a87eed450a7bea7236fdd335a54d7b3e2b310ead5f56dfafecbb17",
    "title": "FACILITY SAFETY WATCH: New Jersey Asks a Court to Shut Down the RAAW Energy Raw Dog Food Plant"
-  },
-  {
-   "id": "20261212113613-your-dog-is-not-a-tax-deduction-with-a-f",
-   "at": "2026-12-12T11:36:13.933682Z",
-   "bytes": 3450,
-   "sha256": "27df82d8b6bda144bf48bc5727491498d0d7c06a247ddcf382e7e4f6240f91b4",
-   "title": "Your dog is not a tax deduction, with a few exceptions"
   }
  ]
 }
