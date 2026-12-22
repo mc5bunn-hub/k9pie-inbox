@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-22T11:35:55.641361Z",
+ "updated": "2026-12-22T11:36:06.854735Z",
  "items": [
+  {
+   "id": "20261222113604-the-3-second-petting-test-that-tells-you",
+   "at": "2026-12-22T11:36:04.556535Z",
+   "bytes": 2953,
+   "sha256": "db3dfbc60eea9609b327d85d6ca35fdecce2d4d41feb89c4e4a97913230fe29a",
+   "title": "The 3-second petting test that tells you if your dog really wants it"
+  },
   {
    "id": "20261222113553-phoenix-firefighters-removed-a-wall-to-f",
    "at": "2026-12-22T11:35:53.269735Z",
@@ -274,13 +281,6 @@
    "bytes": 3468,
    "sha256": "357a07bbb1219245733953184fad227f36bd983603ccd31d449f14b512c365b3",
    "title": "Can dogs get headaches? A vet explains what to watch for"
-  },
-  {
-   "id": "20261213113305-prison-dog-program-has-trained-23-000-do",
-   "at": "2026-12-13T11:33:05.719242Z",
-   "bytes": 3333,
-   "sha256": "ba86df0966cb6dda808385bc8949ca9bb5eee2fbeb9dfd23ef84fa840b70a5a3",
-   "title": "Prison dog program has trained 23,000 dogs since 2002"
   }
  ]
 }
