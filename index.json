@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-22T11:35:42.048054Z",
+ "updated": "2026-12-22T11:35:55.641361Z",
  "items": [
+  {
+   "id": "20261222113553-phoenix-firefighters-removed-a-wall-to-f",
+   "at": "2026-12-22T11:35:53.269735Z",
+   "bytes": 2905,
+   "sha256": "e7dfd5f0989c69c4dde2ba4a6ee988f417c931fc5d731e9ae2fd24d210d02ff0",
+   "title": "Phoenix firefighters removed a wall to free a puppy stuck head-first"
+  },
   {
    "id": "20261222113539-a-mystery-dry-eye-is-costing-west-midlan",
    "at": "2026-12-22T11:35:39.721747Z",
@@ -274,13 +281,6 @@
    "bytes": 3333,
    "sha256": "ba86df0966cb6dda808385bc8949ca9bb5eee2fbeb9dfd23ef84fa840b70a5a3",
    "title": "Prison dog program has trained 23,000 dogs since 2002"
-  },
-  {
-   "id": "20261212115145-facility-safety-watch-new-jersey-asks-a-",
-   "at": "2026-12-12T11:51:45.962569Z",
-   "bytes": 5929,
-   "sha256": "5c6fe8bd48a87eed450a7bea7236fdd335a54d7b3e2b310ead5f56dfafecbb17",
-   "title": "FACILITY SAFETY WATCH: New Jersey Asks a Court to Shut Down the RAAW Energy Raw Dog Food Plant"
   }
  ]
 }
