@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-22T14:05:19.105316Z",
+ "updated": "2026-12-23T11:33:08.973758Z",
  "items": [
+  {
+   "id": "20261223113306-grape-and-raisin-poisonings-in-dogs-trip",
+   "at": "2026-12-23T11:33:06.478034Z",
+   "bytes": 3709,
+   "sha256": "6fc0bdf4cdd9d59a6341875a48303d6ee3807a8215ea2a7ea6e39d4cfb6cc93d",
+   "title": "Grape and raisin poisonings in dogs triple every December"
+  },
   {
    "id": "20261222140514-cooperative-care-how-to-make-vet-visits-",
    "at": "2026-12-22T14:05:14.337499Z",
@@ -274,13 +281,6 @@
    "bytes": 6744,
    "sha256": "645e846b1a784e45eb54a7df5c9b8ea160feb98a391a671c0aad632a96af7e51",
    "title": "A new hemangiosarcoma treatment enters its first dog trial"
-  },
-  {
-   "id": "20261213113328-animal-control-shot-hundreds-of-dogs-new",
-   "at": "2026-12-13T11:33:28.249496Z",
-   "bytes": 3301,
-   "sha256": "8fa1eb2db458ef6db150b35780010379b26eb13e22eb0b7e04a13b7ba219ab62",
-   "title": "Animal control shot hundreds of dogs, New Mexico investigation finds"
   }
  ]
 }
