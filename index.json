@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-23T11:33:08.973758Z",
+ "updated": "2026-12-23T11:33:21.501720Z",
  "items": [
+  {
+   "id": "20261223113319-oklahoma-city-bans-pet-store-puppy-sales",
+   "at": "2026-12-23T11:33:19.457445Z",
+   "bytes": 3269,
+   "sha256": "85d4225c6a0186ca4ccdf811d3dc279f10626b540dae42463bd638c01673f04f",
+   "title": "Oklahoma City bans pet store puppy sales starting in 2028"
+  },
   {
    "id": "20261223113306-grape-and-raisin-poisonings-in-dogs-trip",
    "at": "2026-12-23T11:33:06.478034Z",
@@ -274,13 +281,6 @@
    "bytes": 2911,
    "sha256": "9a5d3ead32cf51b576594e2c734d94a380882858f4df051c69773a3112e9fb14",
    "title": "New Jersey brewery bans dogs inside, and state law is why"
-  },
-  {
-   "id": "20261213150217-a-new-hemangiosarcoma-treatment-enters-i",
-   "at": "2026-12-13T15:02:17.503039Z",
-   "bytes": 6744,
-   "sha256": "645e846b1a784e45eb54a7df5c9b8ea160feb98a391a671c0aad632a96af7e51",
-   "title": "A new hemangiosarcoma treatment enters its first dog trial"
   }
  ]
 }
