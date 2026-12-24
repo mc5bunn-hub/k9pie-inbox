@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-23T13:05:32.998057Z",
+ "updated": "2026-12-24T11:33:50.530846Z",
  "items": [
+  {
+   "id": "20261224113348-an-ai-read-phone-photos-of-lymph-nodes-a",
+   "at": "2026-12-24T11:33:48.336692Z",
+   "bytes": 3255,
+   "sha256": "90eeb4cd19094fa12f60f8eed201473052b51cc03956e413136139db1131b305",
+   "title": "An AI read phone photos of lymph nodes and spotted every lymphoma"
+  },
   {
    "id": "20261223130530-otto-has-already-found-his-present-and-i",
    "at": "2026-12-23T13:05:30.226801Z",
@@ -274,13 +281,6 @@
    "bytes": 5422,
    "sha256": "6d5779b047755de0fef049088decb107e968c1eed253cb96d5f0414ab4a76953",
    "title": "Dogs who have already moved into the wrapping paper"
-  },
-  {
-   "id": "20261214113337-what-your-dog-notices-about-a-new-guest-",
-   "at": "2026-12-14T11:33:37.106367Z",
-   "bytes": 3317,
-   "sha256": "e5d1f5d83114b367b0a8b07f531e5ed536db42d74d7233228705875525859537",
-   "title": "What your dog notices about a new guest before you do"
   }
  ]
 }
