@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-24T11:33:50.530846Z",
+ "updated": "2026-12-24T11:34:08.273203Z",
  "items": [
+  {
+   "id": "20261224113405-massachusetts-rescues-are-now-taking-in-",
+   "at": "2026-12-24T11:34:05.602976Z",
+   "bytes": 3110,
+   "sha256": "e19aa682cf1c88793644c919284aa3d9e564c64ff1d879155a41b9509f11f29b",
+   "title": "Massachusetts rescues are now taking in the state's own dogs"
+  },
   {
    "id": "20261224113348-an-ai-read-phone-photos-of-lymph-nodes-a",
    "at": "2026-12-24T11:33:48.336692Z",
@@ -274,13 +281,6 @@
    "bytes": 3351,
    "sha256": "f67bdcb54776dd3068fa3b7d617110ace40a2873415b218568fdcc6b8b314263",
    "title": "Why Christmas is stressful for your dog, and how to help"
-  },
-  {
-   "id": "20261214130449-dogs-who-have-already-moved-into-the-wra",
-   "at": "2026-12-14T13:04:49.350417Z",
-   "bytes": 5422,
-   "sha256": "6d5779b047755de0fef049088decb107e968c1eed253cb96d5f0414ab4a76953",
-   "title": "Dogs who have already moved into the wrapping paper"
   }
  ]
 }
