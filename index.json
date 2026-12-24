@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-24T11:34:19.682870Z",
+ "updated": "2026-12-24T14:04:44.204037Z",
  "items": [
+  {
+   "id": "20261224140441-fireworks-and-a-scared-dog-a-plan-for-ne",
+   "at": "2026-12-24T14:04:41.937272Z",
+   "bytes": 7308,
+   "sha256": "f438ff7b65aa78619f0d0da5958c5284a73b06cc8e35e03b48ba6cecfd514b12",
+   "title": "Fireworks and a scared dog: a plan for New Year's Eve"
+  },
   {
    "id": "20261224113417-in-a-divorce-most-states-still-split-the",
    "at": "2026-12-24T11:34:17.572351Z",
@@ -274,13 +281,6 @@
    "bytes": 3246,
    "sha256": "af2454e88e57dbcdcca8feca447f17f08112f94b623781214bc43693874bbcff",
    "title": "Buddy's Law would make pet theft a felony in Washington"
-  },
-  {
-   "id": "20261215113344-she-paid-thousands-for-a-puppy-that-neve",
-   "at": "2026-12-15T11:33:44.879155Z",
-   "bytes": 3248,
-   "sha256": "1a84faff49fbd88919b59d38054c850fa20ded81738642ff2cd4303c774c0b43",
-   "title": "She paid thousands for a puppy that never arrived"
   }
  ]
 }
