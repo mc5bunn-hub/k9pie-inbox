@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-25T11:33:50.559351Z",
+ "updated": "2026-12-25T11:48:56.269745Z",
  "items": [
   {
    "id": "20261225113348-an-off-leash-dog-drove-a-monk-seal-off-a",
@@ -127,62 +127,6 @@
    "bytes": 3184,
    "sha256": "0dcf9cbd3742979f06a8e23f770a30ec84458ae6a4c6b90dfc0d09cb70cf8037",
    "title": "The holiday foods that can send your dog to the vet"
-  },
-  {
-   "id": "20261221113620-autopsy-confirms-a-navajo-nation-doctor-",
-   "at": "2026-12-21T11:36:20.974902Z",
-   "bytes": 3322,
-   "sha256": "3b1bbb9af22b6c5f48062ad7347e2dd2beae133171b79bb66d125aa4e8d445c7",
-   "title": "Autopsy confirms a Navajo Nation doctor was killed by dogs"
-  },
-  {
-   "id": "20261220150416-the-first-pd-1-drug-for-dog-melanoma-and",
-   "at": "2026-12-20T15:04:16.124688Z",
-   "bytes": 7563,
-   "sha256": "792933c9acead18124a6e91940393d9390ee00ff0713ca58b5e60b30594ea0f7",
-   "title": "The first PD-1 drug for dog melanoma and mast cell tumors"
-  },
-  {
-   "id": "20261220113527-dogs-and-people-share-some-of-the-genes-",
-   "at": "2026-12-20T11:35:27.015277Z",
-   "bytes": 3391,
-   "sha256": "d0d69e9f107d3fae8c2e6f6814a5f6b3b648e3e9570e1782ef11051619d094bc",
-   "title": "Dogs and people share some of the genes behind personality"
-  },
-  {
-   "id": "20261220113515-dog-mountain-150-unfenced-acres-and-a-do",
-   "at": "2026-12-20T11:35:15.021619Z",
-   "bytes": 3086,
-   "sha256": "08f605e4e220919908f0abd39d082380b4a153d4eee6b4300d1bdc26c94d012f",
-   "title": "Dog Mountain: 150 unfenced acres and a dog chapel in Vermont"
-  },
-  {
-   "id": "20261220113453-the-a-dog-is-for-life-slogan-turns-50-th",
-   "at": "2026-12-20T11:34:53.608081Z",
-   "bytes": 3413,
-   "sha256": "8d66f3385531769b2473019d575fa55adf9a5c3b80a2f3240b93f37d521bf1cc",
-   "title": "The 'a dog is for life' slogan turns 50 this Christmas"
-  },
-  {
-   "id": "20261219115814-when-do-puppy-dog-eyes-start-researchers",
-   "at": "2026-12-19T11:58:14.188227Z",
-   "bytes": 3163,
-   "sha256": "539664bb7c3b02e80ef587b25a3d4dded6de7da65a8bc0e5fefdf2c82e57d574",
-   "title": "When do puppy-dog eyes start? Researchers want retriever puppies"
-  },
-  {
-   "id": "20261219113304-gresham-closed-both-dog-parks-over-mushr",
-   "at": "2026-12-19T11:33:04.470119Z",
-   "bytes": 2861,
-   "sha256": "fdb894e59ee3fd0cba70668f0d0945c373c72625eedb727974ee76a7fb844a70",
-   "title": "Gresham closed both dog parks over mushrooms in the bark chips"
-  },
-  {
-   "id": "20261219113251-a-10-minute-urine-test-for-kidney-injury",
-   "at": "2026-12-19T11:32:51.943973Z",
-   "bytes": 3239,
-   "sha256": "329f4a899f349f205839e692bcb92f35e6c745938d80d40d38a7cc87fa9148ee",
-   "title": "A 10-minute urine test for kidney injury is heading to US vet clinics"
   }
  ]
 }
