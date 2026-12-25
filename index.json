@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-25T13:03:15.322504Z",
+ "updated": "2026-12-25T13:03:25.881286Z",
  "items": [
+  {
+   "id": "20261225130324-lydia-the-husky-puppy-takes-her-first-ch",
+   "at": "2026-12-25T13:03:24.020003Z",
+   "bytes": 2658,
+   "sha256": "7d1d0372f188c0a5ee7f57c58d6485d564bc79fdef9e08f2975ff3810130d0eb",
+   "title": "Lydia the husky puppy takes her first Christmas lights tour"
+  },
   {
    "id": "20261225130313-lydia-the-husky-puppy-takes-her-first-ch",
    "at": "2026-12-25T13:03:13.040268Z",
