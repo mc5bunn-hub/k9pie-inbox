@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-24T14:04:44.204037Z",
+ "updated": "2026-12-25T10:39:49.529184Z",
  "items": [
   {
    "id": "20261224140441-fireworks-and-a-scared-dog-a-plan-for-ne",
@@ -225,62 +225,6 @@
    "bytes": 3320,
    "sha256": "6e2581eb5f9aee4d39e62ec918d1de799c362c07828e042f2972c800e6133300",
    "title": "When a puzzle fails, dogs check in with their humans first"
-  },
-  {
-   "id": "20261217113248-fbi-rescues-26-dogs-from-a-suspected-dog",
-   "at": "2026-12-17T11:32:48.864849Z",
-   "bytes": 3308,
-   "sha256": "238108b76cd507016169a1b2c39c39554ddb91d16a5e8120991fbe056400567c",
-   "title": "FBI rescues 26 dogs from a suspected dogfighting ring in Georgia"
-  },
-  {
-   "id": "20261217113238-antifreeze-sprayed-on-a-fence-killed-an-",
-   "at": "2026-12-17T11:32:38.334133Z",
-   "bytes": 3208,
-   "sha256": "aebb8be334ad8b5773a93b27f11dfc4f9a83a0e6e86351de369598acede624a3",
-   "title": "Antifreeze sprayed on a fence killed an Omaha family's dog"
-  },
-  {
-   "id": "20261216130539-the-ice-maker-drops-a-cube-and-my-dog-co",
-   "at": "2026-12-16T13:05:39.136373Z",
-   "bytes": 5199,
-   "sha256": "9ae3ce57912a988cd254af7d6585fc477ffd1be9a127f1e00460f5972bd2ecf0",
-   "title": "The ice maker drops a cube and my dog comes running"
-  },
-  {
-   "id": "20261216113637-a-dog-fell-through-pond-ice-and-her-owne",
-   "at": "2026-12-16T11:36:37.620627Z",
-   "bytes": 3193,
-   "sha256": "ff1c5aa74f50dc843f638fe3e7b8bbbdd026aaa1b386cec3719c91a5542af571",
-   "title": "A dog fell through pond ice, and her owner went in after her"
-  },
-  {
-   "id": "20261216113425-coyotes-surrounded-a-woman-and-her-small",
-   "at": "2026-12-16T11:34:25.354004Z",
-   "bytes": 3317,
-   "sha256": "fa64e324f173f047a645c87ddf8d507ee3e2526c07a4d7caf8e5e177679dffb9",
-   "title": "Coyotes surrounded a woman and her small dog at night"
-  },
-  {
-   "id": "20261216113350-screwworm-reaches-a-dog-in-san-antonio",
-   "at": "2026-12-16T11:33:50.483427Z",
-   "bytes": 3102,
-   "sha256": "c41027f1b25e70212c6be314bf13ee1975fbdb3256634602b6e918a805c7933d",
-   "title": "Screwworm reaches a dog in San Antonio"
-  },
-  {
-   "id": "20261215140800-how-to-build-confidence-in-a-shy-dog-wit",
-   "at": "2026-12-15T14:08:00.977348Z",
-   "bytes": 7293,
-   "sha256": "5a483f4abd492777edbf7363ec18035f3c4b0e128991bbaf4a5a990cd7569299",
-   "title": "How to build confidence in a shy dog without pushing"
-  },
-  {
-   "id": "20261215113355-buddy-s-law-would-make-pet-theft-a-felon",
-   "at": "2026-12-15T11:33:55.332986Z",
-   "bytes": 3246,
-   "sha256": "af2454e88e57dbcdcca8feca447f17f08112f94b623781214bc43693874bbcff",
-   "title": "Buddy's Law would make pet theft a felony in Washington"
   }
  ]
 }
