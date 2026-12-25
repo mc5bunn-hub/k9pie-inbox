@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-25T11:48:56.269745Z",
+ "updated": "2026-12-25T12:04:53.776901Z",
  "items": [
   {
    "id": "20261225113348-an-off-leash-dog-drove-a-monk-seal-off-a",
@@ -71,62 +71,6 @@
    "bytes": 3269,
    "sha256": "85d4225c6a0186ca4ccdf811d3dc279f10626b540dae42463bd638c01673f04f",
    "title": "Oklahoma City bans pet store puppy sales starting in 2028"
-  },
-  {
-   "id": "20261223113306-grape-and-raisin-poisonings-in-dogs-trip",
-   "at": "2026-12-23T11:33:06.478034Z",
-   "bytes": 3709,
-   "sha256": "6fc0bdf4cdd9d59a6341875a48303d6ee3807a8215ea2a7ea6e39d4cfb6cc93d",
-   "title": "Grape and raisin poisonings in dogs triple every December"
-  },
-  {
-   "id": "20261222140514-cooperative-care-how-to-make-vet-visits-",
-   "at": "2026-12-22T14:05:14.337499Z",
-   "bytes": 7410,
-   "sha256": "c5c0079f64b19c9c3db5cf3da314bab733544de64627d0685fd3173c838a4958",
-   "title": "Cooperative care: how to make vet visits calm for your dog"
-  },
-  {
-   "id": "20261222113604-the-3-second-petting-test-that-tells-you",
-   "at": "2026-12-22T11:36:04.556535Z",
-   "bytes": 2953,
-   "sha256": "db3dfbc60eea9609b327d85d6ca35fdecce2d4d41feb89c4e4a97913230fe29a",
-   "title": "The 3-second petting test that tells you if your dog really wants it"
-  },
-  {
-   "id": "20261222113553-phoenix-firefighters-removed-a-wall-to-f",
-   "at": "2026-12-22T11:35:53.269735Z",
-   "bytes": 2905,
-   "sha256": "e7dfd5f0989c69c4dde2ba4a6ee988f417c931fc5d731e9ae2fd24d210d02ff0",
-   "title": "Phoenix firefighters removed a wall to free a puppy stuck head-first"
-  },
-  {
-   "id": "20261222113539-a-mystery-dry-eye-is-costing-west-midlan",
-   "at": "2026-12-22T11:35:39.721747Z",
-   "bytes": 3345,
-   "sha256": "bbdc737aaf035d8d688edd197c713205e9b38f5ed8c41ad4bd44fdd428cc23b4",
-   "title": "A mystery dry eye is costing West Midlands dogs their eyes"
-  },
-  {
-   "id": "20261221130904-dogs-in-christmas-outfits-with-notes-for",
-   "at": "2026-12-21T13:09:04.151725Z",
-   "bytes": 5322,
-   "sha256": "ba8aeaa41b0ce549cd9598ffbf50e62375a18a1439627478a7cbae6ce68f0ecf",
-   "title": "Dogs in Christmas outfits with notes for the photographer"
-  },
-  {
-   "id": "20261221113644-1-in-13-cardholders-carries-a-regular-pe",
-   "at": "2026-12-21T11:36:44.614212Z",
-   "bytes": 3134,
-   "sha256": "f3476cd72171579a8c8974c5f5f137468e8d0b6d021a0a6e3c29b408755e8b83",
-   "title": "1 in 13 cardholders carries a regular pet charge, Visa says"
-  },
-  {
-   "id": "20261221113634-the-holiday-foods-that-can-send-your-dog",
-   "at": "2026-12-21T11:36:34.413657Z",
-   "bytes": 3184,
-   "sha256": "0dcf9cbd3742979f06a8e23f770a30ec84458ae6a4c6b90dfc0d09cb70cf8037",
-   "title": "The holiday foods that can send your dog to the vet"
   }
  ]
 }
