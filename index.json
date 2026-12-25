@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-25T10:39:49.529184Z",
+ "updated": "2026-12-25T11:01:55.451301Z",
  "items": [
   {
    "id": "20261224140441-fireworks-and-a-scared-dog-a-plan-for-ne",
@@ -136,13 +136,6 @@
    "title": "Dog Mountain: 150 unfenced acres and a dog chapel in Vermont"
   },
   {
-   "id": "20261220113504-the-a-dog-is-for-life-slogan-turns-50-th",
-   "at": "2026-12-20T11:35:04.144580Z",
-   "bytes": 3413,
-   "sha256": "480decb65250b3fdbc467a78f93e3feb3a305a365cebccf00db3462e9934e3be",
-   "title": "The 'a dog is for life' slogan turns 50 this Christmas"
-  },
-  {
    "id": "20261220113453-the-a-dog-is-for-life-slogan-turns-50-th",
    "at": "2026-12-20T11:34:53.608081Z",
    "bytes": 3413,
@@ -169,62 +162,6 @@
    "bytes": 3239,
    "sha256": "329f4a899f349f205839e692bcb92f35e6c745938d80d40d38a7cc87fa9148ee",
    "title": "A 10-minute urine test for kidney injury is heading to US vet clinics"
-  },
-  {
-   "id": "20261218130437-daisy-has-decided-bath-time-is-a-group-a",
-   "at": "2026-12-18T13:04:37.064628Z",
-   "bytes": 2784,
-   "sha256": "de148fd52699b3bad79f4817c85a03f6877a30555a6b2e61fe0a7daff1a0b252",
-   "title": "Daisy has decided bath time is a group activity"
-  },
-  {
-   "id": "20261218113447-congress-passes-the-bark-act-to-make-she",
-   "at": "2026-12-18T11:34:47.861960Z",
-   "bytes": 3315,
-   "sha256": "512c5f46588d4fd8e96c95fd9556324ca7ea14662b04d59036f695a52917abb6",
-   "title": "Congress passes the BARK Act to make shelter donations easier"
-  },
-  {
-   "id": "20261218113436-pet-meds-mailed-from-canada-face-new-cus",
-   "at": "2026-12-18T11:34:36.894026Z",
-   "bytes": 3503,
-   "sha256": "efc609f1c462af03910b6253a14ca9c772400e210310714e3da15b80fa49c229",
-   "title": "Pet meds mailed from Canada face new customs rules in January"
-  },
-  {
-   "id": "20261218113419-dogs-and-cats-grieve-when-someone-leaves",
-   "at": "2026-12-18T11:34:19.292563Z",
-   "bytes": 3288,
-   "sha256": "76e8801e66167c22da1ce02feb4448e45939f0aad0175bde25da1b66bf993494",
-   "title": "Dogs and cats grieve when someone leaves the home, study finds"
-  },
-  {
-   "id": "20261218113407-dogs-and-cats-grieve-when-someone-leaves",
-   "at": "2026-12-18T11:34:07.930000Z",
-   "bytes": 3288,
-   "sha256": "9d8998e04daf28515a8e7aa0a7bfc8d9c4176134d9fc6b30cda933667a3c7973",
-   "title": "Dogs and cats grieve when someone leaves the home, study finds"
-  },
-  {
-   "id": "20261217140733-your-dog-drinks-less-in-winter-how-much-",
-   "at": "2026-12-17T14:07:33.531073Z",
-   "bytes": 7212,
-   "sha256": "3d4e58847e56bd9027e7f0da267db677c8a5f58bd88e64e675bf439b7478b0b2",
-   "title": "Your dog drinks less in winter: how much is enough"
-  },
-  {
-   "id": "20261217114839-facility-safety-watch-fda-warning-letter",
-   "at": "2026-12-17T11:48:39.282969Z",
-   "bytes": 5365,
-   "sha256": "6189bce16e80fb82d21f82ba5955bf48e3411a9f76e0d979a5b2db19d4948e8e",
-   "title": "FACILITY SAFETY WATCH: FDA Warning Letter at the Plant That Makes Dogswell Pet Wormer"
-  },
-  {
-   "id": "20261217113321-when-a-puzzle-fails-dogs-check-in-with-t",
-   "at": "2026-12-17T11:33:21.052710Z",
-   "bytes": 3320,
-   "sha256": "6e2581eb5f9aee4d39e62ec918d1de799c362c07828e042f2972c800e6133300",
-   "title": "When a puzzle fails, dogs check in with their humans first"
   }
  ]
 }
