@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-26T11:34:33.369629Z",
+ "updated": "2026-12-26T11:34:49.903633Z",
  "items": [
+  {
+   "id": "20261226113448-trainer-says-stop-saying-no-to-your-dog-",
+   "at": "2026-12-26T11:34:48.011712Z",
+   "bytes": 3238,
+   "sha256": "ec73e1216927664ce2b2951468e0767688e0bfc5d1c766ec4e1a036e3ceaa555",
+   "title": "Trainer says stop saying 'no' to your dog, and say this instead"
+  },
   {
    "id": "20261226113431-kiki-was-expected-to-have-six-puppies-sh",
    "at": "2026-12-26T11:34:31.407300Z",
