@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-27T11:36:48.690849Z",
+ "updated": "2026-12-27T11:37:05.610683Z",
  "items": [
+  {
+   "id": "20261227113703-we-rate-dogs-has-sponsored-medical-care-",
+   "at": "2026-12-27T11:37:03.450094Z",
+   "bytes": 3110,
+   "sha256": "60bc17eca7716a619efbb70427e0fb15c9a1d488f8170436de059a734797b88d",
+   "title": "We Rate Dogs has sponsored medical care for about 5,000 dogs"
+  },
   {
    "id": "20261227113646-a-microchip-brought-beaux-home-on-christ",
    "at": "2026-12-27T11:36:46.737452Z",
