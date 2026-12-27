@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-27T11:36:24.623571Z",
+ "updated": "2026-12-27T11:36:48.690849Z",
  "items": [
+  {
+   "id": "20261227113646-a-microchip-brought-beaux-home-on-christ",
+   "at": "2026-12-27T11:36:46.737452Z",
+   "bytes": 3042,
+   "sha256": "ea22360978224738fa2d0667a95cc01feea85cf80644684cfa865e3f552b20df",
+   "title": "A microchip brought Beaux home on Christmas Eve, nine months later"
+  },
   {
    "id": "20261227113622-dogs-reaching-for-a-pizza-box-may-have-s",
    "at": "2026-12-27T11:36:22.539697Z",
