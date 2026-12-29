@@ -1,27 +1,5 @@
 {
  "v": 1,
- "updated": "2026-12-29T15:55:08.341901Z",
- "items": [
-  {
-   "id": "20261229140444-potty-training-a-puppy-why-they-pee-righ",
-   "at": "2026-12-29T14:04:44.599172Z",
-   "bytes": 6920,
-   "sha256": "48d9398e17c6a7eb744eb46f9ec6e71f5037b13ff30d1687863671262cef3285",
-   "title": "Potty training a puppy: why they pee right after coming inside"
-  },
-  {
-   "id": "20261229113633-beagle-rescued-after-20-hours-in-a-40-fo",
-   "at": "2026-12-29T11:36:33.158522Z",
-   "bytes": 3091,
-   "sha256": "ec3dc2fe21165af4b07ee6f453f176ae7201ef56e12149b306bfea11178f9033",
-   "title": "Beagle rescued after 20 hours in a 40-foot abandoned well"
-  },
-  {
-   "id": "20261229113417-a-bearded-collie-with-a-contact-lens-has",
-   "at": "2026-12-29T11:34:17.910273Z",
-   "bytes": 2984,
-   "sha256": "68c128abf2e62417fb1d727e80b0d4ca54a2351460117f4336e69433b895b012",
-   "title": "A bearded collie with a contact lens has qualified for Crufts"
-  }
- ]
+ "updated": "2026-12-29T16:55:07.916524Z",
+ "items": []
 }
