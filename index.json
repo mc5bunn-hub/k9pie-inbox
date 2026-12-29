@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T14:04:46.927228Z",
+ "updated": "2026-12-29T14:06:42.388250Z",
  "items": [
   {
    "id": "20261229140444-potty-training-a-puppy-why-they-pee-righ",
@@ -134,62 +134,6 @@
    "bytes": 3471,
    "sha256": "6be352218941a55ea62a4f6e1e3d9508040b29b945b5c312f3f7b400acda78c5",
    "title": "Vet prices are now public in the UK, and New York may be next"
-  },
-  {
-   "id": "20261225113324-bandit-the-mini-aussie-is-found-after-18",
-   "at": "2026-12-25T11:33:24.502511Z",
-   "bytes": 3397,
-   "sha256": "e32107b1f5f65877803ed0c28171a8f1a8756db6fc44aa4cbf3fe98d00bc366f",
-   "title": "Bandit the mini Aussie is found after 18 days on his own"
-  },
-  {
-   "id": "20261224140441-fireworks-and-a-scared-dog-a-plan-for-ne",
-   "at": "2026-12-24T14:04:41.937272Z",
-   "bytes": 7308,
-   "sha256": "f438ff7b65aa78619f0d0da5958c5284a73b06cc8e35e03b48ba6cecfd514b12",
-   "title": "Fireworks and a scared dog: a plan for New Year's Eve"
-  },
-  {
-   "id": "20261224113417-in-a-divorce-most-states-still-split-the",
-   "at": "2026-12-24T11:34:17.572351Z",
-   "bytes": 3221,
-   "sha256": "156c48dec7daa8a33a1659a97c6c218170d8fa810bfb618f6c92badd2b053484",
-   "title": "In a divorce, most states still split the dog like a sofa"
-  },
-  {
-   "id": "20261224113405-massachusetts-rescues-are-now-taking-in-",
-   "at": "2026-12-24T11:34:05.602976Z",
-   "bytes": 3110,
-   "sha256": "e19aa682cf1c88793644c919284aa3d9e564c64ff1d879155a41b9509f11f29b",
-   "title": "Massachusetts rescues are now taking in the state's own dogs"
-  },
-  {
-   "id": "20261224113348-an-ai-read-phone-photos-of-lymph-nodes-a",
-   "at": "2026-12-24T11:33:48.336692Z",
-   "bytes": 3255,
-   "sha256": "90eeb4cd19094fa12f60f8eed201473052b51cc03956e413136139db1131b305",
-   "title": "An AI read phone photos of lymph nodes and spotted every lymphoma"
-  },
-  {
-   "id": "20261223130530-otto-has-already-found-his-present-and-i",
-   "at": "2026-12-23T13:05:30.226801Z",
-   "bytes": 5363,
-   "sha256": "2badbfa67a14cd4014bd497da9b0d0dc988cafd9f2281d78187d9d7dbe8a1d50",
-   "title": "Otto has already found his present and is not being subtle"
-  },
-  {
-   "id": "20261223113349-dog-eye-disease-genes-turn-up-in-breeds-",
-   "at": "2026-12-23T11:33:49.369683Z",
-   "bytes": 3815,
-   "sha256": "031d2c489c5136e5ebc673fd223f607e2a8ccb64b0074370db18ed8586a0d7f3",
-   "title": "Dog eye disease genes turn up in breeds vets did not expect"
-  },
-  {
-   "id": "20261223113319-oklahoma-city-bans-pet-store-puppy-sales",
-   "at": "2026-12-23T11:33:19.457445Z",
-   "bytes": 3269,
-   "sha256": "85d4225c6a0186ca4ccdf811d3dc279f10626b540dae42463bd638c01673f04f",
-   "title": "Oklahoma City bans pet store puppy sales starting in 2028"
   }
  ]
 }
