@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T14:06:42.388250Z",
+ "updated": "2026-12-29T14:55:03.391615Z",
  "items": [
   {
    "id": "20261229140444-potty-training-a-puppy-why-they-pee-righ",
@@ -78,62 +78,6 @@
    "bytes": 3110,
    "sha256": "60bc17eca7716a619efbb70427e0fb15c9a1d488f8170436de059a734797b88d",
    "title": "We Rate Dogs has sponsored medical care for about 5,000 dogs"
-  },
-  {
-   "id": "20261227113646-a-microchip-brought-beaux-home-on-christ",
-   "at": "2026-12-27T11:36:46.737452Z",
-   "bytes": 3042,
-   "sha256": "ea22360978224738fa2d0667a95cc01feea85cf80644684cfa865e3f552b20df",
-   "title": "A microchip brought Beaux home on Christmas Eve, nine months later"
-  },
-  {
-   "id": "20261227113622-dogs-reaching-for-a-pizza-box-may-have-s",
-   "at": "2026-12-27T11:36:22.539697Z",
-   "bytes": 3034,
-   "sha256": "37ab0c81a8c6c350453e71a128b81936149f977e2bc2763fc0584dafe4817843",
-   "title": "Dogs reaching for a pizza box may have started a kitchen fire"
-  },
-  {
-   "id": "20261226113448-trainer-says-stop-saying-no-to-your-dog-",
-   "at": "2026-12-26T11:34:48.011712Z",
-   "bytes": 3238,
-   "sha256": "ec73e1216927664ce2b2951468e0767688e0bfc5d1c766ec4e1a036e3ceaa555",
-   "title": "Trainer says stop saying 'no' to your dog, and say this instead"
-  },
-  {
-   "id": "20261226113431-kiki-was-expected-to-have-six-puppies-sh",
-   "at": "2026-12-26T11:34:31.407300Z",
-   "bytes": 3270,
-   "sha256": "03a044ae86ca75d9508cc4b6e9956dd5fe0ffb251f2a87ccc499fd1db40b3a45",
-   "title": "Kiki was expected to have six puppies. She had 17"
-  },
-  {
-   "id": "20261226113301-surgeons-stacked-extra-plates-to-repair-",
-   "at": "2026-12-26T11:33:01.286494Z",
-   "bytes": 3222,
-   "sha256": "88a969ff05ce136c0e5c9b7264eea0636d10605df92adbc1dea3aa14b7629f4f",
-   "title": "Surgeons stacked extra plates to repair 26 dog knees"
-  },
-  {
-   "id": "20261225130313-lydia-the-husky-puppy-takes-her-first-ch",
-   "at": "2026-12-25T13:03:13.040268Z",
-   "bytes": 2658,
-   "sha256": "6c6c15c0c29be5d918ff80a49735b59e78376054bc75112b3763e2ed538c326c",
-   "title": "Lydia the husky puppy takes her first Christmas lights tour"
-  },
-  {
-   "id": "20261225113348-an-off-leash-dog-drove-a-monk-seal-off-a",
-   "at": "2026-12-25T11:33:48.637877Z",
-   "bytes": 3071,
-   "sha256": "e86ba501f13c98b71ce5c475e13021359ea767a9454a62ea9468d25a0809d0ad",
-   "title": "An off-leash dog drove a monk seal off an Oahu beach"
-  },
-  {
-   "id": "20261225113337-vet-prices-are-now-public-in-the-uk-and-",
-   "at": "2026-12-25T11:33:37.552467Z",
-   "bytes": 3471,
-   "sha256": "6be352218941a55ea62a4f6e1e3d9508040b29b945b5c312f3f7b400acda78c5",
-   "title": "Vet prices are now public in the UK, and New York may be next"
   }
  ]
 }
