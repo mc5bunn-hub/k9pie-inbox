@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T14:55:03.391615Z",
+ "updated": "2026-12-29T15:55:08.341901Z",
  "items": [
   {
    "id": "20261229140444-potty-training-a-puppy-why-they-pee-righ",
@@ -22,62 +22,6 @@
    "bytes": 2984,
    "sha256": "68c128abf2e62417fb1d727e80b0d4ca54a2351460117f4336e69433b895b012",
    "title": "A bearded collie with a contact lens has qualified for Crufts"
-  },
-  {
-   "id": "20261229113407-australian-shepherd-wright-wins-2026-akc",
-   "at": "2026-12-29T11:34:07.649955Z",
-   "bytes": 3021,
-   "sha256": "c60747a968b1a07d75df0963c1dbdb5579ba1eb898c3cfff97e9d8f0237f0028",
-   "title": "Australian Shepherd Wright wins 2026 AKC Best in Show"
-  },
-  {
-   "id": "20261229113356-australian-shepherd-wright-wins-2026-akc",
-   "at": "2026-12-29T11:33:56.878380Z",
-   "bytes": 3021,
-   "sha256": "e09122c27b1f377147a00fa52845f9d4d837b9330f3ab0c0ab5b45d5ec174b75",
-   "title": "Australian Shepherd Wright wins 2026 AKC Best in Show"
-  },
-  {
-   "id": "20261228130535-dogs-who-have-read-your-new-year-s-resol",
-   "at": "2026-12-28T13:05:35.768694Z",
-   "bytes": 5583,
-   "sha256": "6709af01ebf3d42617ed303de7bd2348b973ca107adce7298995b6250815193f",
-   "title": "Dogs who have read your New Year's resolutions"
-  },
-  {
-   "id": "20261228113551-first-day-hikes-where-your-dog-can-come-",
-   "at": "2026-12-28T11:35:51.010001Z",
-   "bytes": 3214,
-   "sha256": "ac9ec88c22d2d8fec326d10baa4590ae5dd7750148e59faa11fc5176427f10bc",
-   "title": "First Day Hikes: where your dog can come on New Year's Day"
-  },
-  {
-   "id": "20261228113532-street-dogs-follow-a-point-only-when-you",
-   "at": "2026-12-28T11:35:32.978137Z",
-   "bytes": 3236,
-   "sha256": "3a188c321cbc6e1484d0eece23c2648d8aa0e07f1b138d444adcbc510b9dc592",
-   "title": "Street dogs follow a point only when your eyes agree, study finds"
-  },
-  {
-   "id": "20261228113511-pope-leo-xiv-reportedly-has-a-puppy-name",
-   "at": "2026-12-28T11:35:11.658383Z",
-   "bytes": 3259,
-   "sha256": "23a39d6106a39f2421d834eb2e3e0b35adde9e7d905497936d73dca0e6ab1485",
-   "title": "Pope Leo XIV reportedly has a puppy named Max, a chow chow"
-  },
-  {
-   "id": "20261227150929-a-tryptophan-boosted-diet-helped-more-do",
-   "at": "2026-12-27T15:09:29.214718Z",
-   "bytes": 7513,
-   "sha256": "d2bbea97e9f7268a2582739dde2375a016e5e603cf1e6821bfa609a7dd16df1d",
-   "title": "A tryptophan-boosted diet helped more dogs with chronic enteropathy"
-  },
-  {
-   "id": "20261227113703-we-rate-dogs-has-sponsored-medical-care-",
-   "at": "2026-12-27T11:37:03.450094Z",
-   "bytes": 3110,
-   "sha256": "60bc17eca7716a619efbb70427e0fb15c9a1d488f8170436de059a734797b88d",
-   "title": "We Rate Dogs has sponsored medical care for about 5,000 dogs"
   }
  ]
 }
