@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-29T11:34:09.654059Z",
+ "updated": "2026-12-29T11:34:19.930939Z",
  "items": [
+  {
+   "id": "20261229113417-a-bearded-collie-with-a-contact-lens-has",
+   "at": "2026-12-29T11:34:17.910273Z",
+   "bytes": 2984,
+   "sha256": "68c128abf2e62417fb1d727e80b0d4ca54a2351460117f4336e69433b895b012",
+   "title": "A bearded collie with a contact lens has qualified for Crufts"
+  },
   {
    "id": "20261229113407-australian-shepherd-wright-wins-2026-akc",
    "at": "2026-12-29T11:34:07.649955Z",
