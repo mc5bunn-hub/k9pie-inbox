@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-30T11:34:21.869048Z",
+ "updated": "2026-12-30T11:34:35.787221Z",
  "items": [
+  {
+   "id": "20261230113433-brewery-sued-after-a-dog-ate-hops-on-its",
+   "at": "2026-12-30T11:34:33.721510Z",
+   "bytes": 3195,
+   "sha256": "7617b84408b65a9306c2181c356e2188a3b30d86f554f81b4d33779170d7e6b4",
+   "title": "Brewery sued after a dog ate hops on its dog-friendly patio"
+  },
   {
    "id": "20261230113419-six-dogs-escaped-a-brooklyn-dog-daycare-",
    "at": "2026-12-30T11:34:19.619318Z",
