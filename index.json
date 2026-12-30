@@ -1,27 +1,5 @@
 {
  "v": 1,
- "updated": "2026-12-30T11:34:46.500197Z",
- "items": [
-  {
-   "id": "20261230113444-the-shaggy-briard-doubled-its-uk-registr",
-   "at": "2026-12-30T11:34:44.434846Z",
-   "bytes": 3139,
-   "sha256": "b0ba8f4a8e6d5e12f12ff1704777dc9d731099f108ef4471e9b874819e42de72",
-   "title": "The shaggy Briard doubled its UK registrations in 2026"
-  },
-  {
-   "id": "20261230113433-brewery-sued-after-a-dog-ate-hops-on-its",
-   "at": "2026-12-30T11:34:33.721510Z",
-   "bytes": 3195,
-   "sha256": "7617b84408b65a9306c2181c356e2188a3b30d86f554f81b4d33779170d7e6b4",
-   "title": "Brewery sued after a dog ate hops on its dog-friendly patio"
-  },
-  {
-   "id": "20261230113419-six-dogs-escaped-a-brooklyn-dog-daycare-",
-   "at": "2026-12-30T11:34:19.619318Z",
-   "bytes": 3213,
-   "sha256": "b73fb27fdd2bbf276d2c7cfec7744fba07a9ebd164bf59b8c2d42f3ca0535539",
-   "title": "Six dogs escaped a Brooklyn dog daycare. Two were killed."
-  }
- ]
+ "updated": "2026-12-30T11:55:03.628133Z",
+ "items": []
 }
