@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-30T11:34:35.787221Z",
+ "updated": "2026-12-30T11:34:46.500197Z",
  "items": [
+  {
+   "id": "20261230113444-the-shaggy-briard-doubled-its-uk-registr",
+   "at": "2026-12-30T11:34:44.434846Z",
+   "bytes": 3139,
+   "sha256": "b0ba8f4a8e6d5e12f12ff1704777dc9d731099f108ef4471e9b874819e42de72",
+   "title": "The shaggy Briard doubled its UK registrations in 2026"
+  },
   {
    "id": "20261230113433-brewery-sued-after-a-dog-ate-hops-on-its",
    "at": "2026-12-30T11:34:33.721510Z",
