@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2026-12-31T11:33:24.397846Z",
+ "updated": "2026-12-31T11:33:48.896360Z",
  "items": [
+  {
+   "id": "20261231113346-a-2-year-old-died-after-walking-to-the-f",
+   "at": "2026-12-31T11:33:46.989752Z",
+   "bytes": 3271,
+   "sha256": "4f2b91b8a24e03a74e56f1bee1682b1202bef92072f87fe8049a3dfbf494b0aa",
+   "title": "A 2-year-old died after walking to the family's chained dog"
+  },
   {
    "id": "20261231113322-strangers-stopped-i-65-traffic-to-save-a",
    "at": "2026-12-31T11:33:22.354331Z",
