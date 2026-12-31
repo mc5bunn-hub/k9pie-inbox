@@ -1,27 +1,5 @@
 {
  "v": 1,
- "updated": "2026-12-31T11:33:48.896360Z",
- "items": [
-  {
-   "id": "20261231113346-a-2-year-old-died-after-walking-to-the-f",
-   "at": "2026-12-31T11:33:46.989752Z",
-   "bytes": 3271,
-   "sha256": "4f2b91b8a24e03a74e56f1bee1682b1202bef92072f87fe8049a3dfbf494b0aa",
-   "title": "A 2-year-old died after walking to the family's chained dog"
-  },
-  {
-   "id": "20261231113322-strangers-stopped-i-65-traffic-to-save-a",
-   "at": "2026-12-31T11:33:22.354331Z",
-   "bytes": 3074,
-   "sha256": "637aa469d9d4b91e63dd1761302efd9d22bbec32138d931e21fc0aa257a39c3a",
-   "title": "Strangers stopped I-65 traffic to save a puppy, then adopted her"
-  },
-  {
-   "id": "20261231113235-louie-the-goldendoodle-was-stolen-from-o",
-   "at": "2026-12-31T11:32:35.792383Z",
-   "bytes": 3371,
-   "sha256": "0a46a263c856255b41e174010bbebb5f4a5d490a9abf3fa66b52046d7c851cdd",
-   "title": "Louie the goldendoodle was stolen from outside a grocery store"
-  }
- ]
+ "updated": "2026-12-31T11:55:09.888296Z",
+ "items": []
 }
