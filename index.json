@@ -1,7 +1,14 @@
 {
  "v": 1,
- "updated": "2027-01-02T11:33:54.448545Z",
+ "updated": "2027-01-02T11:34:30.181259Z",
  "items": [
+  {
+   "id": "20270102113428-a-no-kill-rescue-is-accused-of-shooting-",
+   "at": "2027-01-02T11:34:28.207661Z",
+   "bytes": 3227,
+   "sha256": "847820a0cfcf21f25e728aa25baf118d395098b08c2bce81744355a48505b34b",
+   "title": "A no-kill rescue is accused of shooting dogs and faking adoptions"
+  },
   {
    "id": "20270102113352-harley-the-three-legged-senior-dog-was-p",
    "at": "2027-01-02T11:33:52.222196Z",
