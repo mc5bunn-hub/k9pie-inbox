@@ -1,27 +1,5 @@
 {
  "v": 1,
- "updated": "2027-01-02T11:35:29.024747Z",
- "items": [
-  {
-   "id": "20270102113527-shelter-vets-say-the-case-against-spay-n",
-   "at": "2027-01-02T11:35:27.036251Z",
-   "bytes": 3295,
-   "sha256": "04f41bd3051199a08127ae1d51de944b5a10cf28e12e422e68a4d023cb445077",
-   "title": "Shelter vets say the case against spay-neuter is thinner than it sounds"
-  },
-  {
-   "id": "20270102113428-a-no-kill-rescue-is-accused-of-shooting-",
-   "at": "2027-01-02T11:34:28.207661Z",
-   "bytes": 3227,
-   "sha256": "847820a0cfcf21f25e728aa25baf118d395098b08c2bce81744355a48505b34b",
-   "title": "A no-kill rescue is accused of shooting dogs and faking adoptions"
-  },
-  {
-   "id": "20270102113352-harley-the-three-legged-senior-dog-was-p",
-   "at": "2027-01-02T11:33:52.222196Z",
-   "bytes": 3227,
-   "sha256": "223982b69963b09815d6160922e7ea65fd22093037707d97240305a4776f2ff1",
-   "title": "Harley the three-legged senior dog was pulled from a drainage channel"
-  }
- ]
+ "updated": "2027-01-02T11:55:04.818813Z",
+ "items": []
 }
